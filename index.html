@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SpellCasting • Manifest Love, Power & Destiny</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #fafafa;
+      color: #111;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.6;
+      padding: 20px 15px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+      color: #000;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: #555;
+      max-width: 650px;
+      margin: 0 auto 30px;
+      font-weight: 400;
+    }
+
+    .spells-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+
+    .spell-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border: 1px solid #eee;
+    }
+
+    .spell-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+
+    .spell-image {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .spell-content {
+      padding: 25px 20px 30px;
+      text-align: left;
+    }
+
+    .spell-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #000;
+    }
+
+    .spell-desc {
+      font-size: 1rem;
+      color: #444;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+
+    .spell-price {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #000;
+      margin-bottom: 20px;
+    }
+
+    .buy-btn {
+      display: block;
+      width: 100%;
+      padding: 14px 0;
+      background: #000;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.2s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .buy-btn:hover {
+      background: #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 20px;
+      color: #888;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.2rem; }
+      .spells-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SpellCasting</h1>
+      <p class="subtitle">Powerful, ancient spells — crafted to manifest love, obsession, destiny, and dream careers. No rituals. No candles. Just results.</p>
+    </header>
+
+    <div class="spells-grid">
+
+      <!-- Echo Spell -->
+      <div class="spell-card">
+        <img src="https://i.imgur.com/VgFjWQq.jpg" alt="Echo Spell" class="spell-image">
+        <div class="spell-content">
+          <h3 class="spell-title">Echo Spell</h3>
+          <p class="spell-desc">Amplifies your intentions — sends them back into the universe three times stronger.</p>
+          <p class="spell-price">€200</p>
+          <a href="#" class="buy-btn">Cast This Spell</a>
+        </div>
+      </div>
+
+      <!-- Love Spell -->
+      <div class="spell-card">
+        <img src="https://i.imgur.com/3GzR8xP.jpg" alt="Love Spell" class="spell-image">
+        <div class="spell-content">
+          <h3 class="spell-title">Love Spell</h3>
+          <p class="spell-desc">Awakens true romantic love in the heart of the one you desire.</p>
+          <p class="spell-price">€200</p>
+          <a href="#" class="buy-btn">Cast This Spell</a>
+        </div>
+      </div>
+
+      <!-- Obsession Spell -->
+      <div class="spell-card">
+        <img src="https://i.imgur.com/5YJmHlD.jpg" alt="Obsession Spell" class="spell-image">
+        <div class="spell-content">
+          <h3 class="spell-title">Obsession Spell</h3>
+          <p class="spell-desc">Makes you an irresistible, consuming thought in their mind.</p>
+          <p class="spell-price">€200</p>
+          <a href="#" class="buy-btn">Cast This Spell</a>
+        </div>
+      </div>
+
+      <!-- Comeback Spell -->
+      <div class="spell-card">
+        <img src="https://i.imgur.com/9XKtR0v.jpg" alt="Comeback Spell" class="spell-image">
+        <div class="spell-content">
+          <h3 class="spell-title">Comeback Spell</h3>
+          <p class="spell-desc">Brings them back — erases past wounds, reopens their heart.</p>
+          <p class="spell-price">€200</p>
+          <a href="#" class="buy-btn">Cast This Spell</a>
+        </div>
+      </div>
+
+      <!-- Desire Spell -->
+      <div class="spell-card">
+        <img src="https://i.imgur.com/mVUwOQr.jpg" alt="Desire Spell" class="spell-image">
+        <div 
